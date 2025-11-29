@@ -1,0 +1,664 @@
+<html>
+<head>
+<style>
+*{margin: 0;
+padding: 0;}
+body {font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+.wrapper{ width:100%; }
+.main{ margin:auto;}
+.div{ width:100%; margin:0 auto;}
+.hdbx{ width:100%; }
+.head{ width:100%;  background-color: brown; display:flex; color:white; padding:9px 0px 9px 0px;}
+.head1{width:30%;}
+.head2{width:60%; text-align:right; padding-right:40px;}
+.head3{width:10%; float:right;  }
+.hdbx2{width:100%; display:flex;  background-color: rgb(255, 255, 255);}
+.logo{ width:20%; }
+.lgbx1{ width:60%; text-align:right;}
+.lgbx2{ width:20%;text-align:center;}
+.lgtxt{ color:aqua; font-weight: bolder;}
+.lgbxsub{width:80%; margin: -25 auto;  background-color: rgb(255, 255, 255); display: flex; justify-content: space-between; z-index: 50; position: relative;}
+.lgsub1{width:70%; text-align:center; list-style: none; justify-content: space-between; display: flex;}
+.lgsub2{width:20%; float:right;  align-items: right;}
+.button{ width:253px; height:70px; text-align: center; background-color: rgb(228, 149, 12); border:none;}
+.div2{background-image: url(bgimg.png);
+  height: 100%; background-color: black; opacity: 0.8; z-index: 10; position: relative; text-align:left; align-items: center; background-repeat: no-repeat; background-size: cover; justify-content: left; display:flex}
+.vra{ width:90%;  background-image: url(vara.png); background-repeat: no-repeat; display: flex;}
+.vara{width:30%; text-align: right;}
+.vara2{width:80%;}
+.bgbx{color: aliceblue;}
+.vara2{width:80%;}
+.div3{width:100%; display: flex;}
+.chechi{width:50%;}
+.chechitxt{width:50%;}
+.chechibtn{width:100%; display: flex;}
+.div4{width:100%;}
+.bgchechi{width:50%;}
+.div4{width:100%;  background-image: url(bgchechii.png); background-size: cover; background-repeat: no-repeat; height: 100%; z-index: 10; position: relative; text-align:left; align-items: center; }
+.sdiv4{width:100%; display: flex; background-repeat: no-repeat; height: 100%; z-index: 10; position: relative; text-align:left; align-items: center;}
+.bgchechi1{width:43%;  float:right;}
+.bgchechi{width:85%; background-color: white; float:right;height: 60%; justify-content: space-evenly; border-radius: 20px; padding-bottom: 20%; }
+.subbg{width:90%;  background-color: white; float:right;height: 70%; justify-content: space-evenly; border-radius: 20px; text-align:left; align-items:center; height:100%;}
+.bgchechi2{width:55%; height: 40%; }
+.button2{  width:200px; height:60px; text-align: center; background-color: rgb(240, 92, 114) ; border:none;}
+.div5{width:100%; background-color: rgb(240, 92, 114) ; display:flex;}
+.d51{ width:25%;  background-color: rgb(240, 92, 114) ; text-align:center; color:white; align-items:center; }
+.d52{ width:25%;  background-color: rgb(240, 92, 114) ; text-align:center; color:white; align-items:center;}
+.d53{ width:25%;  background-color: rgb(240, 92, 114) ; text-align:center; color:white; align-items:center;}
+.d54{ width:25%;  background-color: rgb(240, 92, 114) ; text-align:center; color:white; align-items:center;}
+.study-top img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.study-card {
+  text-align: center;
+  background: #fff;
+  padding-bottom: 10px;
+}
+
+.study-card h3 {
+  margin: 10px 0;
+}
+
+.grid-4 {
+  display: grid;padding-top: 134px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Our Studies Section */
+.our-studies {
+  text-align: center;
+  padding: 80px 0;
+}
+
+.subhead {
+  color: #e54b5a;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.box {
+  border: 1px solid #eee;
+  padding: 20px;
+  text-align: left;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);background:#f05c72;color:white;
+}
+
+.latest-news {
+  background: #fff5f7;
+  padding: 80px 0;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.news-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.news-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.news-content {
+  padding: 20px;
+}
+
+.meta {
+  color: gray;
+  font-size: 14px;
+}
+
+/* Banner */
+.banner {
+  position: relative;
+  text-align: left;
+}
+
+.banner img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.banner-text {
+  position: absolute;
+  bottom: 30px;
+  left: 50px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Partners Section */
+.partners {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.logos {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+/* Instagram Section */
+.instagram {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.insta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.insta-grid img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Footer */
+.footer {
+  background: #e54b5a;
+  color: #fff;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.footer form {
+  margin-top: 15px;
+}
+
+.footer input {
+  padding: 10px;
+  width: 250px;
+  border: none;
+  border-radius: 4px;
+}
+
+.footer button {
+  padding: 10px 20px;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer button:hover {
+  background: #111;
+}
+.tp{border-right: 4px solid red;
+    padding: 10px;
+    border-left: 4px solid red;}
+    .footer-section {
+  background: url('FOOT.jpg') no-repeat center center/cover;
+  padding: 80px 0;
+  color: #0e0909;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-logo img {
+  width: 60px;
+  height: 60px;
+}
+
+.footer-logo h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.footer-logo span {
+  font-size: 14px;
+  text-transform: uppercase;
+  color: #ccc;
+  font-weight: 400;
+}
+
+.footer-left p {
+  color: #ccc;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+.footer-address h4 {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 5px;
+  position: relative;
+}
+
+.footer-address h4::before {
+  content: "—";
+  color: #fff;
+  margin-right: 8px;
+}
+
+.footer-address p {
+  margin: 0;
+  font-size: 15px;
+  color: #ccc;
+}
+
+.branches {
+  color: #ff8a00;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.copy {
+  margin-top: 25px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* Right side columns */
+.footer-right {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+  flex: 2;
+  justify-content: space-between;
+}
+
+.footer-col h4 {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.footer-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+  color: #fff;
+}
+
+</style>
+</head>
+
+
+
+<!--css matram-->
+
+
+
+
+
+<body>
+<div class="wrapper">
+    <div class="main">
+           <!-- mukalil thirnu mone-->
+
+   <div class="div">
+          
+             <!-- mukalil thirnu mone-->
+                      
+                 <div class="hdbx">
+                       <!-- mukalil red petti-->
+                      
+                     <div class="head"><div class="head1">  Starts TOMMOROW! Our biggest event of the year</div>
+                             <div class="head2">faqs </div>
+                             <div class="head3"><a href="google.com" style="text-decoration:none; color:white;">Login / Register</a></div> 
+                                
+                            </div>
+                             <!-- mukalil red petti close-->
+                              <div class="hdbx2">    <!--thzhathe logo petti-->
+                                                 <div class="logo"><img src="logo.png"></div>
+                                                 <div class="lgbx1"> <p class="lgtxt">EMAIL ADDRESS </p>  info@example.com</div>
+                                                   <div class="lgbx2"> <p class="lgtxt">PHONE NUMBER </p>  85964586255</div>
+                                        </div>
+                               
+                                        <!--thzhathe logo petti close-->
+
+                                      <div class="lgbxsub">  <!--nadukatte headbx-->  
+                                                 <ul  class="lgsub1">
+                                                    <li> Home</li>
+                                                      <li>Academics </li>
+                                                        <li> Admission</li>
+                                                          <li>Pages </li>
+                                                            <li> Blog</li>
+                                                              <li>Contact </li>
+                                                 </ul>
+                                                 <div class="lgsub2"><button class="button"> Free Join Us</button></div>
+                
+                                              </div>  <!--nadukatte headbx close-->
+                                                       
+                                           
+
+                                    </div>    
+                                                         <div class="div2">
+                                                          
+                                                            <div class="bgbx">
+                                                            
+                                                            <h3 style="margin: 0;">For A Better Future</h3><br>
+                                                            <h1 style="margin: 0;">TO LEARN ABOUT<br>THE WORLD</h1>                                                          
+                                                          
+                                                          </div>
+                                                      
+                                                      </div>
+                                         <!--background image ulla div -->
+                        
+                                         <div class="vra"><!--vara ulla box-->
+                                          <div class="vara"><br><br><h1>Affortability</h1>
+                                          <p>excuse me gydi ui iuh ii i<br>hh uuhdiaoinp avai o[avu apk </p><br><br></div>
+                                           <div class="vara"><br><br><h1>Affortability</h1>
+                                          <p>excuse me gydi ui iuh ii i<br>hh uuhdiaoinp avai o[avu apk </p><br><br></div>
+                                           <div class="vara"><br><br><h1>Affortability</h1>
+                                          <p>excuse me gydi ui iuh ii i<br>hh uuhdiaoinp avai o[avu apk </p><br><br>
+                                          </div>
+                                         </div><!--vara ulla box close-->
+                                           
+                                                          <div class="div3"><!--div3-->
+                                                             <div class="chechi"><img src="chechi.png" width="100%";></div>
+                                                                 <div class="chechitxt">
+                                                                     <img src="">
+                                                                    <h3> About The Liggeet</h3>
+                                                                      <h1>Liggeet Open Day</h1>
+                                                     <p>Etiam in arcu dictum, maximus libero ac, porttitor ante. Mauris in ultricies odio, id porttitor nulla. Phasellus tristique vehicula eros i hendrerit.
+                                                       Interdum et malesuada fames ac ante ipsumisth primis faucibus. Maecenas ultricies finibus est.</p>
+                                                       <div class="chechibtn"> <!--chechi button-->
+                                                        <ul class="lgsub1"><div><li><h3> Find The Right Program      </h3>      </li>                    <li>   <h3> Request Information</h3>  </li> </div>              
+                                                                          <div><li> <h3> Start Your Application</h3></li>
+
+                                                   <li>   <h3>Inspiring Student Life </h3> </div> </li></ul> </div> 
+                                                      <br>
+
+                                                     <br> <button class="button">More Detials</button>
+                                                                    </div> <!--chechi button close-->
+                                                                       
+                                                                 </div>
+                                                            </div><!--div3 close-->
+                                                                  
+                                                                <div class="div4"> <!--bgchechi-->
+                                                                  <div class="sdiv4"><div class="bgchechi1"><!--cheche petti-->
+                                                                    <div class="bgchechi" ><div class="subbg"><h1 style="font-weight: bolder;">
+                                                                      <br>  <br>    
+                                                                      Laboratory and <br>Facilities<br></h1>
+                                                                   <h1> _________</h1>
+                                                                  <p> Etiam in arcu dictum, maximus libero ac, porttitor ante.<br>
+                                                                          Mauris in ultricies odio, id porttitor nulla. Phasellus<br>
+                                                                                 tristique vehicula eros id hendrerit. Interdum et<br>
+                                                                          malesuada fames ac. </p>
+                                                                       <button class="button2" style="color:white;">More Details   </button>     </div>                      
+                                                                                
+                                                                </div></div><!--cheche petti close-->
+                                                                   <div class="bgchechi2"><img src="hole.png" width="60px" style="float: right;"></div></div>
+
+                                                                   <div class="div5"><!--pink petti-->
+                                                                    <div class="d51">
+                                                                      <br>
+                                                                      <h1>1234</h1>
+                                                                      <h3>FINISHED SESSIONS</h3><!--one-->
+                                                                    </div>
+
+                                                                     <div class="d51">
+                                                                      <br>
+                                                                      <h1>100%</h1>
+                                                                      <h3>SATISFACTION RATE</h3><!--two-->
+                                                                    </div>
+
+                                                                    <div class="d51">
+                                                                      <br>
+                                                                      <h1>2562+</h1>
+                                                                      <h3>ENROLLED LEARNERS</h3><!--three-->
+                                                                    </div>
+
+                                                                    <div class="d51">
+                                                                      <br>
+                                                                      <h1>100</h1>
+                                                                      <h3>ONLINE INSTRUCTORS</h3><!--four-->
+                                                                    </div>
+
+ 
+                                                                   </div><!--pink petti close-->
+                                                             </div><!--bgchechi close-->
+
+                                                    <section class="study-top">
+                                                    <div class="container grid-4">
+                                                     <div class="study-card"><img src="imagebx1.jpg" alt="Study"><div class="tp">Education</div></div>
+                                                     <div class="study-card"><img src="imagebxx2.png" alt="Study"><div class="tp">Graduate Admissions</div></div>
+                                                     <div class="study-card"><img src="imgbx3.png" alt="Study"><div class="tp">Undergraduate Admissions</div></div>
+                                                     <div class="study-card"><img src="imagebxx4.jpg" alt="Study"><div class="tp">Research at Liggeet</div></div>
+                                                      </div>
+                                                      </section>
+
+                                                    <section class="our-studies">
+                                                      <div class="container">
+                                                        <h4 class="subhead">Student studies</h4>
+                                                        <h2>Our Studies</h2>
+                                                                  <div class="grid-4">
+                                                                    <div class="box">Architecture<p>Sed gravida nisl a porta tincidunt.</p></div>
+                                                                    <div class="box">Design<p>Sed gravida nisl a porta tincidunt.</p></div>
+                                                                    <div class="box">Engineering<p>Sed gravida nisl a porta tincidunt.</p></div>
+                                                                    <div class="box highlight">Sciences<p>Sed gravida nisl a porta tincidunt.</p></div>
+                                                                    <div class="box">Education<p>Sed gravida nisl a porta tincidunt.</p></div>
+                                                                    <div class="box">IT<p>Sed gravida nisl a porta tincidunt.</p></div>
+                                                                    <div class="box">Health Care<p>Sed gravida nisl a porta tincidunt.</p></div>
+                                                                    <div class="box">Economy<p>Sed gravida nisl a porta tincidunt.</p></div>
+                                                                  </div>
+                                                                </div>
+                                                              </section>
+
+                                                              <section class="latest-news">
+                                                                <div class="container">
+                                                                  <h4 class="subhead">News & Blogs</h4>
+                                                                  <h2>Latest News</h2>
+                                                                  <div class="news-grid">
+                                                                    <div class="news-card">
+                                                                      <img src="img11.png" alt="News">
+                                                                      <div class="news-content">
+                                                                        <p class="meta">Author | 10/30/2022</p>
+                                                                        <h3>Autism rates have increased and show differences in ethnic minorities</h3>
+                                                                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                                                      </div>
+                                                                    </div>
+                                                                    <div class="news-card">
+                                                                      <img src="img12.png" alt="News">
+                                                                      <div class="news-content">
+                                                                        <p class="meta">Author | 10/30/2022</p>
+                                                                        <h3>Gender inequality in higher education persists</h3>
+                                                                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                                                      </div>
+                                                                    </div>
+                                                                    <div class="news-card">
+                                                                      <img src="img13.png" alt="News">
+                                                                      <div class="news-content">
+                                                                        <p class="meta">Author | 10/30/2022</p>
+                                                                        <h3>Higher education is part of the Agenda 2030 ecosystem</h3>
+                                                                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                                                                      </div>
+                                                                    </div>
+                                                                  </div>
+                                                                </div>
+                                                              </section>
+
+                                                              <section class="banner">
+                                                                <img src="bg2.jpg" alt="Banner">
+                                                                <div class="banner-text">
+                                                                  <h3>For A Better Future</h3>
+                                                                  <h1>TO LEARN ABOUT THE WORLD</h1>
+                                                                  <div class="banner-date">
+                                                                    <p>25 Aug, 2022</p>
+                                                                    <h4>Open library literature talks...</h4>
+                                                                    <p>10:00 AM - 12:00PM | United Arab Emirates</p>
+                                                                  </div>
+                                                                </div>
+                                                              </section>
+
+                                                              <section class="partners">
+                                                                <div class="container">
+                                                                  <h3>Trusted By 1k+ Company Around The World!</h3>
+                                                                  <div class="logos">
+                                                                    <span>Palm Marina</span>
+                                                                    <span>Minimal</span>
+                                                                    <span>Smatrico</span>
+                                                                    <span>Utopix</span>
+                                                                  </div>
+                                                                </div>
+                                                              </section>
+
+                                                              <section class="instagram">
+                                                                <div class="container">
+                                                                  <h4 class="subhead">Instagram</h4>
+                                                                  <h2>From @liggeet_official on Instagram</h2>
+                                                                  <div class="insta-grid">
+                                                                    <img src="smallimage.png" alt="Insta">
+                                                                    <img src="smallimage2.png" alt="Insta">
+                                                                    <img src="smallimage3.png" alt="Insta">
+                                                                    <img src="smallimage4.png" alt="Insta">
+                                                                    <img src="smallimage5.png" alt="Insta">
+                                                                    <img src="smallimage6.png" alt="Insta">
+                                                                    <img src="smallimage7.png" alt="Insta">
+                                                                    <img src="smallimage8.png" alt="Insta">
+                                                                  </div>
+                                                                </div>
+                                                              </section>
+
+                                                              <footer class="footer">
+                                                                <div class="container">
+                                                                  <p>Get the latest Liggeet news delivered to your inbox</p>
+                                                                  <form>
+                                                                    <input type="email" placeholder="Email Address">
+                                                                    <button>Find out more</button>
+                                                                  </form>
+                                                                </div>
+                                                            </footer>
+                                                                                                              
+                                                                         <footer class="footer-section">
+  <div class="footer-container">
+    <div class="footer-left">
+      <div class="footer-logo">
+        <img src="logoz.png">
+        <h2>UNIVERSITY<BR><span>LIGGEET</span></h2>
+      
+      </div>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+
+      <div class="footer-address">
+        <h4>United States</h4>
+        <p>141, First Floor, 12 St Roots Terrace, Los Angeles 90010.</p>
+        <p>Front Desk: + (406) 555-0120</p>
+      </div>
+      <a href="#" class="branches">Our All Branches</a>
+
+      <p class="copy">© 2025 Liggeet. All Rights Reserved</p>
+    </div>
+
+    <div class="footer-right">
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Courses</a></li>
+          <li><a href="#">News</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Links</h4>
+        <ul>
+          <li><a href="#">Students</a></li>
+          <li><a href="#">Faculty & Staffs</a></li>
+          <li><a href="#">Visit</a></li>
+          <li><a href="#">Registration</a></li>
+          <li><a href="#">Services</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="#">Academics</a></li>
+          <li><a href="#">Admissions</a></li>
+          <li><a href="#">Programs</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Give to liggeet</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+                                                 
+
+
+    <!--thazhe thudaruth mone-->
+
+     </div>  <!--div-->
+                                                                
+
+
+    <!--thazhe thudaruth mone-->
+
+    </div><!--main-->
+    </div><!--wrapper-->
+    </body>
+   </html>

@@ -1,0 +1,17 @@
+.spider{width: 100%; height: 50px;background-color: red;}
+      .yamal{width: 90%;background-color: beige; position: relative;margin: 0 auto;
+    justify-content: space-between;
+ color: aqua;}
+        .rapter{ width: 100%; height: 100%;background-image: url(freed.png);
+        background-size: cover; color: white; font-size: 28px; position: absolute;}
+        .buffer{width: 50px; list-style: none; padding: 20px;}
+        .para{display: flex; float: left;}
+        .yong{ background-color: orange; float: right;width: 30%;
+        color: white; text-align: center;}
+        .kk{ width: 100%;}
+        .yamal {display: flex;}
+        .rak{width: 100%; height: auto; color: rgb(4, 179, 179); text-align: right;
+        font-size: 20px;}
+        .wrpr { margin: 0 auto; }
+        .logosection {display: flex; justify-content: space-between;width: 90%;
+    margin: 0 auto;}
